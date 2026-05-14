@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Оконные пакеты для частных домов: комплект, замер, производство и монтаж." />
+  <title>Окна для частного дома — комплект под ключ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="roof-sky roof-sky--layer" id="roof-sky" aria-hidden="true">
+      <div class="roof-sky__cloud roof-sky__cloud--1"></div>
+      <div class="roof-sky__cloud roof-sky__cloud--2"></div>
+    </div>
+    <div class="roof-wrap">
+      <div class="roof roof--triangle" id="roof-parallax" aria-hidden="true">
+        <div class="roof__mass">
+          <div class="roof__shingles"></div>
+          <div class="roof__snow"></div>
+        </div>
+        <div class="roof__apex" aria-hidden="true"></div>
+        <div
+          class="roof__chimney"
+          id="chimney"
+          tabindex="0"
+          role="button"
+          aria-label="Клик или Enter — пышный дым из трубы. Направление дыма зависит от положения курсора."
+        >
+          <div class="roof__chimney-cap"></div>
+          <div class="chimney-smoke" id="chimney-smoke" aria-hidden="true"></div>
+        </div>
+        <div class="roof__drip"></div>
+      </div>
+    </div>
+    <div class="cornice">
+      <div class="cornice__inner container">
+        <a class="brand" href="#top">ДомОкно</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" id="nav-toggle">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="visually-hidden">Открыть меню</span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li><a href="#about">О пакете</a></li>
+            <li><a href="#included">Что входит</a></li>
+            <li><a href="#process">Как заказать</a></li>
+            <li><a href="#contact">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section section--facade" id="about">
+      <div class="facade-strip container" aria-hidden="true">
+        <div class="facade-strip__wall">
+          <div class="illu-window illu-window--narrow" data-tilt-card>
+            <div class="illu-window__frame">
+              <div class="illu-window__glass illu-window__glass--warm"></div>
+            </div>
+            <div class="illu-window__sill"></div>
+          </div>
+          <div class="illu-window illu-window--tall" data-tilt-card>
+            <div class="illu-window__frame">
+              <div class="illu-window__glass illu-window__glass--sky"></div>
+            </div>
+            <div class="illu-window__sill"></div>
+          </div>
+          <div class="illu-window illu-window--wide" data-tilt-card>
+            <div class="illu-window__frame">
+              <div class="illu-window__glass illu-window__glass--evening"></div>
+            </div>
+            <div class="illu-window__sill"></div>
+          </div>
+          <div class="illu-window illu-window--small" data-tilt-card>
+            <div class="illu-window__frame">
+              <div class="illu-window__glass illu-window__glass--kitchen"></div>
+            </div>
+            <div class="illu-window__sill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Комплект для частного дома</p>
+          <h1>Оконные пакеты с понятным составом и сроками</h1>
+          <p class="lead">
+            Подберём решение под фасад и климат, согласуем этапы и монтаж. Стоимость уточняется после замера — без скрытых позиций в смете.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contact">Заказать замер</a>
+            <a class="btn btn--ghost" href="#contact">Получить расчёт</a>
+          </div>
+        </div>
+
+        <div class="hero__windows-col">
+          <p class="hero__demo-label">Интерактив</p>
+          <div
+            class="window-live"
+            id="live-window"
+            role="button"
+            tabindex="0"
+            aria-pressed="false"
+            aria-label="Демо-окно: нажмите, чтобы открыть или закрыть створку"
+          >
+            <span class="window-live__hint">Клик — открыть створку</span>
+            <div class="window-live__frame">
+              <div class="window-live__sash window-live__sash--fixed">
+                <span class="window-live__mullion"></span>
+              </div>
+              <div class="window-live__sash window-live__sash--openable" id="live-sash">
+                <span class="window-live__mullion"></span>
+                <span class="window-live__handle"></span>
+              </div>
+            </div>
+            <div class="window-live__sill"></div>
+          </div>
+
+          <div class="window-card window-card--static" role="img" aria-label="Второе окно на фасаде">
+            <div class="window-card__frame">
+              <div class="window-card__inner">
+                <div class="window-card__pane"></div>
+                <div class="window-card__pane window-card__pane--right"></div>
+              </div>
+            </div>
+            <div class="window-card__sill"></div>
+            <p class="window-card__caption">Тепло · тишина · свет</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="benefits-title">
+      <div class="container">
+        <h2 id="benefits-title" class="section__title">Почему заказывают пакетом</h2>
+        <ul class="benefits">
+          <li class="window-tile" data-tilt-card>
+            <div class="window-tile__header" aria-hidden="true">
+              <span class="window-tile__mini-glass"></span>
+            </div>
+            <h3>Единая ответственность</h3>
+            <p>Один договор на комплект: профиль, стеклопакет, фурнитура и сопутствующие элементы.</p>
+          </li>
+          <li class="window-tile" data-tilt-card>
+            <div class="window-tile__header" aria-hidden="true">
+              <span class="window-tile__mini-glass"></span>
+            </div>
+            <h3>Сроки по этапам</h3>
+            <p>Замер, производство и монтаж — с заранее озвученными вехами, без «потом разберёмся».</p>
+          </li>
+          <li class="window-tile" data-tilt-card>
+            <div class="window-tile__header" aria-hidden="true">
+              <span class="window-tile__mini-glass"></span>
+            </div>
+            <h3>Под частный дом</h3>
+            <p>Учитываем этажность, откосы, отливы и особенности фасада — не «как в типовой квартире».</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="included" aria-labelledby="included-title">
+      <div class="container">
+        <h2 id="included-title" class="section__title">Что входит в пакет</h2>
+        <p class="section__intro">Состав фиксируем в спецификации; точные размеры и опции — после замера на объекте.</p>
+        <ul class="checklist">
+          <li>Профиль и камера под вашу теплотехнику</li>
+          <li>Стеклопакет по согласованной схеме</li>
+          <li>Фурнитура и уплотнители</li>
+          <li>Отливы и примыкания — по проекту откосов</li>
+          <li>Монтаж по согласованию и регламенту</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--muted" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <h2 id="process-title" class="section__title">Как заказать</h2>
+        <ol class="steps">
+          <li class="window-tile steps__item" data-tilt-card>
+            <span class="steps__num">1</span>
+            <h3>Заявка и консультация</h3>
+            <p>Обсуждаем задачу, примерный бюджет и сроки. Подскажем, какие опции имеют смысл.</p>
+          </li>
+          <li class="window-tile steps__item" data-tilt-card>
+            <span class="steps__num">2</span>
+            <h3>Замер на объекте</h3>
+            <p>Точные размеры, узлы примыкания, пожелания по открыванию — фиксируем в акте.</p>
+          </li>
+          <li class="window-tile steps__item" data-tilt-card>
+            <span class="steps__num">3</span>
+            <h3>Производство и монтаж</h3>
+            <p>Изготовление по спецификации и установка в согласованное окно — с приёмкой по чек-листу.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container container--narrow">
+        <h2 id="contact-title" class="section__title">Заявка на замер или расчёт</h2>
+        <p class="section__intro">Оставьте контакты — перезвоним в рабочее время. Поля с звёздочкой обязательны.</p>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form__row">
+            <label for="name">Имя <span class="req">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="form__row">
+            <label for="phone">Телефон <span class="req">*</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+          </div>
+          <div class="form__row">
+            <label for="city">Город или район <span class="req">*</span></label>
+            <input id="city" name="city" type="text" autocomplete="address-level2" required />
+          </div>
+          <div class="form__row">
+            <label for="comment">Комментарий</label>
+            <textarea id="comment" name="comment" rows="4" placeholder="Количество проёмов, этаж, пожелания по цвету"></textarea>
+          </div>
+          <div class="form__row form__row--checkbox">
+            <input id="consent" name="consent" type="checkbox" required />
+            <label for="consent">Согласен на обработку персональных данных <span class="req">*</span></label>
+          </div>
+          <p class="form__message" id="form-message" role="status" aria-live="polite" hidden></p>
+          <button class="btn btn--primary btn--block" type="submit">Отправить заявку</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="podjezd" id="podjezd">
+      <div class="podjezd__ceiling" aria-hidden="true">
+        <div class="podjezd__ceiling-light" id="ceiling-light"></div>
+      </div>
+      <div class="podjezd__wall">
+        <div class="podjezd__wall-inner" aria-hidden="true">
+          <div class="podjezd__conduit"></div>
+          <div class="podjezd__tiles"></div>
+          <div class="podjezd__number">12</div>
+        </div>
+      </div>
+      <div class="podjezd__ground">
+        <div class="podjezd__lamp" id="porch-lamp" aria-hidden="true"></div>
+        <div class="podjezd__steps" aria-hidden="true">
+          <div class="step"></div>
+          <div class="step"></div>
+          <div class="step"></div>
+          <div class="step"></div>
+        </div>
+        <div class="podjezd__door-area">
+          <div class="door-scene">
+            <button type="button" class="podjezd__switch" id="light-switch" aria-pressed="false" title="Свет в подъезде">
+              <span class="podjezd__switch-knob"></span>
+            </button>
+            <div class="door-block">
+              <div class="door-block__intercom" id="intercom">
+                <span class="door-block__intercom-lens"></span>
+                <span class="door-block__intercom-grid"></span>
+                <button type="button" class="door-block__buzzer" id="buzzer" aria-label="Кнопка звонка"></button>
+              </div>
+              <div class="door-block__door-wrap">
+                <div class="door-block__door" id="entrance-door" role="button" tabindex="0" aria-label="Постучать в дверь (анимация)">
+                  <div class="door-block__infill"></div>
+                  <div class="door-block__infill door-block__infill--right"></div>
+                  <span class="door-block__mail"></span>
+                  <span class="door-block__peephole"></span>
+                  <span class="door-block__handle"></span>
+                  <span class="door-block__hinges" aria-hidden="true"></span>
+                </div>
+                <div class="door-block__plate">
+                  <p class="door-block__plate-text">Тел.: +7 (000) 000-00-00</p>
+                  <p class="door-block__plate-sub">Пн–Сб, 9:00–18:00</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="podjezd__legal container">
+        <p>© <span id="year"></span> ДомОкно. Данные на сайте носят ознакомительный характер.</p>
+        <p><a href="#">Политика конфиденциальности</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
